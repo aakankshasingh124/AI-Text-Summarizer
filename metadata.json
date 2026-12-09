@@ -1,0 +1,8 @@
+{
+  "name": "Remix AI Text Summarizer",
+  "description": "Split-pane text, PDF, and web URL summarizer with adjustable summary length and multi-language translation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
